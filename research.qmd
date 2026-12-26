@@ -15,7 +15,7 @@ Related work showed that heartburn-based screening guidelines [miss a large shar
 
 Survivors of childhood cancer face a higher risk of new tumors later in life. In a pooled study of 11,840 survivors, those carrying rare inherited variants in genes tied to a specific cancer were [more likely to develop that cancer](https://doi.org/10.1093/jnci/djaf260), often at a younger age.
 
-A [follow-up study](https://doi.org/10.1093/jncics/pkag030) focused on homologous recombination, a DNA repair pathway. Variants raised the risk of radiation-related tumors, but only in tissue outside the direct treatment field, where doses are lower. Results like these could help tailor long-term follow-up.
+A [follow-up study](https://doi.org/10.1093/jncics/pkag030) focused on homologous recombination, a DNA repair pathway. Variants raised the risk of radiation-related tumors that arose well away from the treatment field, but not of those in or near it. Results like these could help tailor long-term follow-up.
 
 ## Mosaic chromosome loss
 
