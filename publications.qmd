@@ -1,0 +1,8 @@
+---
+title: "Publications"
+subtitle: "Peer-reviewed articles. Earlier papers appear under the name Shawn A. Zamani."
+---
+
+Also on [Google Scholar](https://scholar.google.com/citations?user=Fe5SoeUAAAAJ&hl=en) and [My NCBI](https://www.ncbi.nlm.nih.gov/myncbi/shahriar.zamani.1/bibliography/public/).
+
+{{< pubs >}}

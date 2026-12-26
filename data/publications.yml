@@ -1,0 +1,113 @@
+# The single source for every publication list on the site (Publications page,
+# home page, CV page and CV PDF). To add a paper, copy a block to the top.
+#
+#   selected: true   also shows it on the home page
+#   note:            optional, e.g. joint first authorship
+#   "Zamani SA" is put in bold automatically.
+publications:
+  - title: "Homologous recombination repair germline variants and subsequent neoplasm risk among childhood cancer survivors"
+    authors: "Zamani SA, Karyadi DM, Hartley SW, Gibson TM, Sampson JN, Kraft P, Chanock SJ, Morton LM"
+    journal: "JNCI Cancer Spectrum"
+    year: 2026
+    details: "10(3): pkag030"
+    doi: "10.1093/jncics/pkag030"
+    pmc: "PMC13200737"
+
+  - title: "Integrated epidemiological and molecular data inform the relationship between precancer and cancer states of esophageal adenocarcinoma"
+    authors: "Zamani SA, Wu L, Black EL, Bartram A, Ng AWT, Secrier M, … Coleman HG, Fitzgerald RC"
+    journal: "Nature Medicine"
+    year: 2026
+    details: "32(5): 1805–1816"
+    doi: "10.1038/s41591-026-04331-8"
+    pmc: "PMC13190344"
+    note: "Joint first author with L. Wu; co-corresponding author"
+    selected: true
+
+  - title: "Germline rare variants in cancer susceptibility genes and subsequent neoplasm risk after childhood cancer"
+    authors: "Zamani SA, Karyadi DM, Hartley SW, Gibson TM, Sampson JN, Kraft P, Chanock SJ, Morton LM"
+    journal: "Journal of the National Cancer Institute"
+    year: 2025
+    details: "117(12): 2545–2555"
+    doi: "10.1093/jnci/djaf260"
+    pmc: "PMC12628269"
+    selected: true
+
+  - title: "Somatic copy number deletion of chromosome 22q in papillary thyroid carcinoma"
+    authors: "Lee OW, Karyadi DM, Hartley SW, Zhou W, Machiela MJ, Zamani SA, … Morton LM, Chanock SJ"
+    journal: "European Thyroid Journal"
+    year: 2025
+    details: "14(1): e240235"
+    doi: "10.1530/ETJ-24-0235"
+    pmc: "PMC11816035"
+
+  - title: "Use of cholesterol-lowering medications in relation to risk of primary liver cancer in the Clinical Practice Research Datalink"
+    authors: "Zamani SA, Graubard BI, Hyer M, Carver E, Petrick JL, McGlynn KA"
+    journal: "Cancer"
+    year: 2024
+    details: "130(20): 3506–3518"
+    doi: "10.1002/cncr.35436"
+    pmc: "PMC12969511"
+    selected: true
+
+  - title: "Targeted screening for Barrett's esophagus and esophageal cancer: post hoc analysis from the randomized BEST3 trial"
+    authors: "Tan WK, Maroni R, Offman J, Zamani SA, BEST3 Trial Team, Sasieni PD, Fitzgerald RC"
+    journal: "Gastroenterology"
+    year: 2024
+    details: "167(4): 798–800"
+    doi: "10.1053/j.gastro.2024.04.030"
+
+  - title: "Disentangling oncogenic amplicons in esophageal adenocarcinoma"
+    authors: "Ng AWT, McClurg DP, Wesley B, Zamani SA, Black E, Miremadi A, … Nowicki-Osuch K, Fitzgerald RC"
+    journal: "Nature Communications"
+    year: 2024
+    details: "15: 4074"
+    doi: "10.1038/s41467-024-47619-4"
+    pmc: "PMC11094127"
+
+  - title: "A decade of the Oesophageal Cancer Clinical and Molecular Stratification Consortium"
+    authors: "Peters CJ, Ang Y, Ciccarelli FD, Coles H, Coleman HG, … Zamani SA, … Fitzgerald RC"
+    journal: "Nature Medicine"
+    year: 2024
+    details: "30(1): 14–16"
+    doi: "10.1038/s41591-023-02676-y"
+
+  - title: "Mutational signature dynamics shaping the evolution of oesophageal adenocarcinoma"
+    authors: "Abbas S, Pich O, Devonshire G, Zamani SA, Katz-Summercorn A, Killcoyne S, … Fitzgerald RC, Secrier M"
+    journal: "Nature Communications"
+    year: 2023
+    details: "14: 4239"
+    doi: "10.1038/s41467-023-39957-6"
+    pmc: "PMC10349863"
+
+  - title: "Limitations of heartburn and other societies' criteria in Barrett's screening for detecting de novo esophageal adenocarcinoma"
+    authors: "Sawas T, Zamani SA, Killcoyne S, Dullea A, Wang KK, Iyer PG, Fitzgerald RC, Katzka DA"
+    journal: "Clinical Gastroenterology and Hepatology"
+    year: 2022
+    details: "20(8): 1709–1718"
+    doi: "10.1016/j.cgh.2021.10.039"
+    note: "Joint first author with T. Sawas"
+    selected: true
+
+  - title: "Birth cohort-specific trends of sun-related behaviors among individuals from an international consortium of melanoma-prone families"
+    authors: "Lacson JCA, Zamani SA, Froes LAR, Mitra N, Qian L, Doyle SH, … Newton-Bishop JA, Kanetsky PA"
+    journal: "BMC Public Health"
+    year: 2021
+    details: "21: 692"
+    doi: "10.1186/s12889-021-10424-5"
+    pmc: "PMC8063451"
+    note: "Joint first author with J.C.A. Lacson"
+
+  - title: "Dietary polyunsaturated fat intake in relation to head and neck, esophageal, and gastric cancer incidence in the National Institutes of Health–AARP Diet and Health Study"
+    authors: "Zamani SA, McClain KM, Graubard BI, Liao LM, Abnet CC, Cook MB, Petrick JL"
+    journal: "American Journal of Epidemiology"
+    year: 2020
+    details: "189(10): 1096–1113"
+    doi: "10.1093/aje/kwaa024"
+    pmc: "PMC7666417"
+
+  - title: "A mixed-methods assessment of a peer-enforced tobacco- and smoke-free policy at a large urban university"
+    authors: "Gatto A, Powell SE, Walters EF, Zamani SA, Sales LB, DeBate R"
+    journal: "Journal of Community Health"
+    year: 2019
+    details: "44(2): 365–376"
+    doi: "10.1007/s10900-018-0593-y"

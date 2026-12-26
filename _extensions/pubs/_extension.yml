@@ -1,0 +1,8 @@
+title: Publications
+author: Shahriar A. Zamani
+version: 1.0.0
+contributes:
+  shortcodes:
+    - pubs.lua
+  filters:
+    - when.lua

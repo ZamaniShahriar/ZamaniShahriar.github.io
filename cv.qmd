@@ -1,0 +1,118 @@
+---
+title: "Curriculum vitae"
+format:
+  html: default
+  typst:
+    papersize: us-letter
+    margin: {x: 0.9in, y: 0.9in}
+    fontsize: 10.5pt
+    title: "Shahriar A. Zamani, Ph.D."
+    subtitle: "Curriculum vitae"
+    output-file: shahriar-zamani-cv.pdf
+format-links: false
+---
+
+::: {.content-visible when-format="html"}
+[Download as PDF](shahriar-zamani-cv.pdf)
+:::
+
+::: {.content-visible when-format="typst"}
+National Cancer Institute, National Institutes of Health\
+[shahriar.zamani@nih.gov](mailto:shahriar.zamani@nih.gov) | [ORCID 0000-0001-8622-5013](https://orcid.org/0000-0001-8622-5013)
+:::
+
+## Education
+
+**Ph.D., Oncology**, University of Cambridge [2019 – 2023]{.when}\
+Early Cancer Institute. Supervisors: Rebecca Fitzgerald and Antonis Antoniou.\
+Dissertation: [*Integrating Epidemiological and Genomic Factors to Inform Outcomes in Barrett's Oesophagus and Oesophageal Adenocarcinoma*](https://doi.org/10.17863/CAM.96926)
+
+**B.S., Public Health**, *summa cum laude*, University of South Florida [2016 – 2018]{.when}\
+College of Public Health and Judy Genshaft Honors College
+
+**A.A., Liberal Arts**, *summa cum laude*, Hillsborough Community College [2014 – 2016]{.when}
+
+## Research experience
+
+**Cancer Prevention Fellow**, National Cancer Institute [2023 – present]{.when}\
+Division of Cancer Epidemiology and Genetics. Integrative Tumor Epidemiology Branch with Mitchell Machiela (since 2025); Radiation Epidemiology Branch with Lindsay Morton (2023 – 2025).
+
+**Research Assistant**, Moffitt Cancer Center [2018 – 2019]{.when}\
+Department of Cancer Epidemiology, with Peter Kanetsky
+
+**Amgen Scholar**, National Cancer Institute [2018]{.when}\
+Metabolic Epidemiology Branch, with Jessica Petrick and Michael Cook
+
+**Senior Research Assistant**, Moffitt Cancer Center [2018]{.when}\
+Department of Health Outcomes and Behavior, with Karen Brandon
+
+**Research Assistant**, University of South Florida [2017 – 2018]{.when}\
+Morsani College of Medicine and College of Public Health
+
+## Awards and honors
+
+**NIH Fellows Award for Research Excellence** [2024]{.when}
+
+**Scholar-in-Training Award**, American Association for Cancer Research [2024]{.when}
+
+**Gates Cambridge Scholar** [2019]{.when}
+
+**Outstanding Graduate Award**, University of South Florida [2018]{.when}
+
+**Marshall Scholarship Finalist** [2018]{.when}
+
+**Outstanding Undergraduate Research Award**, University of South Florida [2018]{.when}
+
+**Jack Kent Cooke Scholar** [2016 and 2018]{.when}
+
+## Publications
+
+{{< pubs style=cv >}}
+
+## Selected talks and posters
+
+**Homologous recombination repair variants and subsequent neoplasm risk after childhood cancer** [2025]{.when}\
+Late-breaking poster, AACR Annual Meeting, Chicago
+
+**Germline variants in cancer susceptibility genes and subsequent neoplasm risks after childhood cancer** [2024]{.when}\
+Poster, AACR Annual Meeting, San Diego
+
+**Risk factors and mutational processes in two phenotypes of oesophageal adenocarcinoma** [2022]{.when}\
+Talk, International Cancer Genome Consortium Workshop and ARGO Meeting, Verona
+
+**Dietary polyunsaturated fat intake and liver cancer incidence** [2020]{.when}\
+Poster, Society for Epidemiologic Research Annual Meeting, virtual
+
+## Teaching and mentoring
+
+**Peer Mentor**, NCI Cancer Prevention Fellowship Program [2024 – present]{.when}
+
+**Emerging Scholars Mentor**, University of South Florida [2020 – present]{.when}
+
+**Alumni Mentor**, Hillsborough Community College Honors Institute [2020 – present]{.when}
+
+**Postgraduate Bioinformatics Trainer**, University of Cambridge [2021 – 2023]{.when}
+
+## Leadership and service
+
+**Trustee**, UAW 2750, NIH Fellows United [2025 – 2028]{.when}
+
+**Chief Judge**, NIH Fellows Award for Research Excellence Committee [2025]{.when}
+
+**Chair**, inaugural NCATS–NCI Intramural Trainees' Retreat [2024]{.when}
+
+**Co-chair**, Cancer Prevention Fellowship Program Fall Symposium [2024]{.when}
+
+**Resources Working Group Lead**, NCI Cancer Survivorship Research Unit [2023 – present]{.when}
+
+**National Scholarships Advisory Committee**, University of South Florida [2019 – present]{.when}
+
+**Co-Lead Data Champion**, University of Cambridge [2019 – 2023]{.when}
+
+**Abstract Reviewer and International Subcommittee Member**, Society for Epidemiologic Research [2019 – 2022]{.when}
+
+## Skills
+
+**Computing:** R, Python, SAS, Stata, Git, shell, high-performance computing, HTML/CSS, Quarto
+
+**Languages:** English, Farsi (native proficiency), Arabic (elementary)

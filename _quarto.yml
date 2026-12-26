@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - fonts/
+
+metadata-files:
+  - data/publications.yml
+
+filters:
+  - pubs
+
+website:
+  title: "Shahriar A. Zamani"
+  description: "Cancer epidemiologist studying how cancers begin and how to find them earlier."
+  site-url: https://zamanishahriar.github.io
+  image: images/shahriar-zamani.jpg
+  open-graph: true
+  search: false
+  navbar:
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    left: "The views here are my own and do not represent my employer."
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    # The first theme listed is the default. Swap the two blocks to default to light.
+    theme:
+      dark: [cosmo, styles/dark.scss, styles/site.scss]
+      light: [cosmo, styles/light.scss, styles/site.scss]
+    toc: false
+    anchor-sections: false
+    link-external-newwindow: false

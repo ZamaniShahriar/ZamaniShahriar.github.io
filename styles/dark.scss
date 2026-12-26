@@ -1,0 +1,13 @@
+/*-- scss:defaults --*/
+// Dark theme colours (the default). Greens echo the T>C class in mutation plots.
+$body-bg: #14181b;
+$body-color: #dfe4e6;
+$link-color: #b2d97c;
+$muted: #9aa5aa;
+$rule: #2b3236;
+$navbar-bg: $body-bg;
+$navbar-fg: $body-color;
+$navbar-hl: $link-color;
+$footer-bg: $body-bg;
+$footer-fg: $muted;
+$spectrum: (#35b9e9, #7d888d, #ee5a52, #aeb6b9, #a1cf64, #efb6b0);
