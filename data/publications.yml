@@ -1,5 +1,5 @@
 # The single source for every publication list on the site (Publications page,
-# home page, CV page and CV PDF). To add a paper, copy a block to the top.
+# home page, research pages and generated CV). To add a paper, copy a block to the top.
 #
 #   selected: true   also shows it on the home page
 #   note:            optional, e.g. joint first authorship
@@ -11,6 +11,10 @@ publications:
     year: 2026
     details: "10(3): pkag030"
     doi: "10.1093/jncics/pkag030"
+    month: May
+    page: hrr-variants-survivors
+    area: genomics
+    summary: "DNA repair variants were linked to tumors away from the radiation field."
     pmc: "PMC13200737"
 
   - title: "Integrated epidemiological and molecular data inform the relationship between precancer and cancer states of esophageal adenocarcinoma"
@@ -19,6 +23,10 @@ publications:
     year: 2026
     details: "32(5): 1805–1816"
     doi: "10.1038/s41591-026-04331-8"
+    month: May
+    page: single-pathway-esophageal-adenocarcinoma
+    area: evolution
+    summary: "Tumors with and without visible Barrett's look alike, which points to a single route."
     pmc: "PMC13190344"
     note: "Joint first author with L. Wu; co-corresponding author"
     selected: true
@@ -29,6 +37,10 @@ publications:
     year: 2025
     details: "117(12): 2545–2555"
     doi: "10.1093/jnci/djaf260"
+    month: December
+    page: germline-variants-survivors
+    area: genomics
+    summary: "Survivors with a variant in a gene tied to a specific cancer were more likely to develop it."
     pmc: "PMC12628269"
     selected: true
 
@@ -38,6 +50,10 @@ publications:
     year: 2025
     details: "14(1): e240235"
     doi: "10.1530/ETJ-24-0235"
+    month: February
+    page: thyroid-22q-deletion
+    area: genomics
+    summary: "Loss of chromosome arm 22q often accompanies RAS mutations in papillary thyroid cancer."
     pmc: "PMC11816035"
 
   - title: "Use of cholesterol-lowering medications in relation to risk of primary liver cancer in the Clinical Practice Research Datalink"
@@ -46,8 +62,11 @@ publications:
     year: 2024
     details: "130(20): 3506–3518"
     doi: "10.1002/cncr.35436"
+    month: October
+    page: cholesterol-medications-liver-cancer
+    area: other
+    summary: "Cholesterol absorption inhibitors were associated with a lower risk of liver cancer."
     pmc: "PMC12969511"
-    selected: true
 
   - title: "Targeted screening for Barrett's esophagus and esophageal cancer: post hoc analysis from the randomized BEST3 trial"
     authors: "Tan WK, Maroni R, Offman J, Zamani SA, BEST3 Trial Team, Sasieni PD, Fitzgerald RC"
@@ -55,6 +74,10 @@ publications:
     year: 2024
     details: "167(4): 798–800"
     doi: "10.1053/j.gastro.2024.04.030"
+    month: September
+    page: best3-targeted-screening
+    area: evolution
+    summary: "A further analysis of the BEST3 trial of Barrett's screening."
 
   - title: "Disentangling oncogenic amplicons in esophageal adenocarcinoma"
     authors: "Ng AWT, McClurg DP, Wesley B, Zamani SA, Black E, Miremadi A, … Nowicki-Osuch K, Fitzgerald RC"
@@ -62,6 +85,10 @@ publications:
     year: 2024
     details: "15: 4074"
     doi: "10.1038/s41467-024-47619-4"
+    month: May
+    page: oncogenic-amplicons
+    area: evolution
+    summary: "How esophageal tumors gain extra copies of cancer genes, sometimes on circles of DNA."
     pmc: "PMC11094127"
 
   - title: "A decade of the Oesophageal Cancer Clinical and Molecular Stratification Consortium"
@@ -70,6 +97,10 @@ publications:
     year: 2024
     details: "30(1): 14–16"
     doi: "10.1038/s41591-023-02676-y"
+    month: January
+    page: occams-decade
+    area: evolution
+    summary: "A look back at ten years of the OCCAMS consortium."
 
   - title: "Mutational signature dynamics shaping the evolution of oesophageal adenocarcinoma"
     authors: "Abbas S, Pich O, Devonshire G, Zamani SA, Katz-Summercorn A, Killcoyne S, … Fitzgerald RC, Secrier M"
@@ -77,6 +108,10 @@ publications:
     year: 2023
     details: "14: 4239"
     doi: "10.1038/s41467-023-39957-6"
+    month: July
+    page: mutational-signature-dynamics
+    area: evolution
+    summary: "The mutational processes at work as Barrett's esophagus turns into cancer."
     pmc: "PMC10349863"
 
   - title: "Limitations of heartburn and other societies' criteria in Barrett's screening for detecting de novo esophageal adenocarcinoma"
@@ -85,6 +120,10 @@ publications:
     year: 2022
     details: "20(8): 1709–1718"
     doi: "10.1016/j.cgh.2021.10.039"
+    month: August
+    page: barretts-screening-criteria
+    area: evolution
+    summary: "Heartburn-based screening rules would have missed many people with this cancer."
     note: "Joint first author with T. Sawas"
     selected: true
 
@@ -94,6 +133,10 @@ publications:
     year: 2021
     details: "21: 692"
     doi: "10.1186/s12889-021-10424-5"
+    month: April
+    page: sun-behaviors-melanoma-families
+    area: other
+    summary: "In melanoma-prone families, sunscreen use rose, but so did sunbed use."
     pmc: "PMC8063451"
     note: "Joint first author with J.C.A. Lacson"
 
@@ -103,6 +146,10 @@ publications:
     year: 2020
     details: "189(10): 1096–1113"
     doi: "10.1093/aje/kwaa024"
+    month: October
+    page: omega3-upper-gi-cancer
+    area: other
+    summary: "People who ate more long-chain omega-3 fats had lower risks of two cancers."
     pmc: "PMC7666417"
 
   - title: "A mixed-methods assessment of a peer-enforced tobacco- and smoke-free policy at a large urban university"
@@ -111,3 +158,33 @@ publications:
     year: 2019
     details: "44(2): 365–376"
     doi: "10.1007/s10900-018-0593-y"
+    month: April
+    page: campus-tobacco-policy
+    area: other
+    summary: "A campus tobacco policy that relied on peers to enforce it was not effective in reducing tobacco use."
+
+# Research areas: the cards on the home and Research pages, and the filter buttons
+# on the Publications page. `key` is what each paper's `area:` refers to.
+#   minor: true   shows the area as one quiet line below the cards
+# An area with no papers yet is left out of the filter buttons.
+research-areas:
+  - key: evolution
+    name: "Precancer, cancer evolution, and early detection"
+    question: "Where do cancers come from, how do they change, and can we catch them sooner?"
+    page: /research/evolution.qmd
+
+  - key: genomics
+    name: "Germline genetics and somatic genomics"
+    question: "Which inherited variants raise the risk of cancer, and which changes arise in the tumor?"
+    page: /research/germline-genetics.qmd
+
+  - key: x-chromosome
+    name: "X chromosome loss"
+    question: "What happens when cells lose an X chromosome, and does it matter for solid tumors?"
+    page: /research/x-chromosome-loss.qmd
+
+  - key: other
+    name: "Other"
+    question: "Earlier studies of diet, medicines, sunlight and tobacco."
+    page: /research/other.qmd
+    minor: true

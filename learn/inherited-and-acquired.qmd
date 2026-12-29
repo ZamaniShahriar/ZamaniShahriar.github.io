@@ -1,0 +1,25 @@
+---
+title: "Inherited and acquired variants"
+subtitle: "The difference between the DNA you were born with and the changes a tumor picks up."
+---
+
+Cancer is a disease of DNA, but most cancers are not inherited. The two ideas fit together once you separate two kinds of variant.
+
+| | Inherited (germline) | Acquired (somatic) |
+|---|---|---|
+| When it appears | Before birth, passed on by a parent or new in the egg or sperm | At any point in life |
+| Where it is found | In nearly every cell | Only in the cell where it arose, and its descendants |
+| Can it be passed on? | Yes | No, unless it is in an egg or sperm |
+| How we find it | Usually blood or saliva | Usually by comparing a tumor with normal tissue |
+
+## How much cancer is inherited?
+
+Up to 10% of cancers may be caused by inherited genetic changes ([National Cancer Institute](https://www.cancer.gov/about-cancer/causes-prevention/genetics)). Carrying one raises the risk. It does not mean that cancer is certain.
+
+## Why both matter
+
+An inherited variant can weaken a safeguard, such as a DNA repair pathway. Acquired changes then build up more easily. In survivors of childhood cancer, a third influence comes into play, because radiation and some chemotherapy also damage DNA.
+
+In our study of survivors, odds ratios ranged from 2.6 to 20.4 when the gene matched the cancer. Across all dominant susceptibility genes and all later tumors, the odds ratio was 1.4. A variant tells you most about the cancers its gene is known for.
+
+[See the chart and the research behind it](/research/germline-genetics.qmd).

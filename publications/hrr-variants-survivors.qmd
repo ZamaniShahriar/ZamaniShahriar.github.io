@@ -1,0 +1,41 @@
+---
+title: "Homologous recombination repair germline variants and subsequent neoplasm risk among childhood cancer survivors"
+author-list:
+  - "Shahriar A Zamani"
+  - "Danielle M Karyadi"
+  - "Stephen W Hartley"
+  - "Todd M Gibson"
+  - "Joshua N Sampson"
+  - "Peter Kraft"
+  - "Stephen J Chanock"
+  - "Lindsay M Morton"
+---
+
+## The question
+
+Radiation raises the risk of a later tumor. Does it matter whether a survivor inherited a harmful variant in homologous recombination, a pathway that repairs broken DNA?
+
+## What we did
+
+We matched each survivor who developed a radiation-related tumor to similar survivors who had not.
+
+::: {.numbers}
+12,180
+: survivors from two cohorts
+
+10.3%
+: carried a harmful variant in the pathway
+
+1,301
+: developed at least one radiation-related tumor
+:::
+
+## What we found
+
+{{< chart hrr >}}
+
+Carriers had a higher risk in body regions outside the treatment field, where the dose was below 10 Gy. We found no association for tumors in or near the field, or in survivors who had no radiation.
+
+## What to keep in mind
+
+There were too few carriers to study most genes one at a time, and most participants had European genetic ancestry.

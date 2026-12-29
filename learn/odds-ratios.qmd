@@ -1,0 +1,27 @@
+---
+title: "How to read an odds ratio"
+subtitle: "What the number means, what the line around it means, and how it relates to actual risk."
+---
+
+An odds ratio compares two groups. If it is 1, the outcome is equally common in both. Above 1, it is more common in the first group. Below 1, it is less common.
+
+## The line matters as much as the dot
+
+{{< chart liver >}}
+
+Each dot is the best estimate. The line is the 95% confidence interval, the range of values that fit the data reasonably well.
+
+- **Look for the dashed line at 1.** If the interval crosses it, the data are compatible with no difference.
+- **Look at the width.** A wide interval means few people or few cases. The estimate for niacin runs from 0.59 to 7.20, so it tells us little.
+
+## From an odds ratio to actual risk
+
+A large odds ratio can still mean a small risk if the outcome is rare. Move the sliders to see. These are made-up numbers, not study results.
+
+{{< include /_includes/_risk-tool.md >}}
+
+## An association is not a cause
+
+People who take a medicine differ from people who do not. They may be older or sicker, and researchers can adjust only for what they can measure. That is why the higher risk with bile acid sequestrants above does not show that they cause liver cancer.
+
+[See more examples from my research](/research/other.qmd).

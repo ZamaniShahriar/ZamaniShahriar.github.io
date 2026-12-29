@@ -1,0 +1,37 @@
+---
+title: "Dietary polyunsaturated fat intake in relation to head and neck, esophageal, and gastric cancer incidence in the National Institutes of Health–AARP Diet and Health Study"
+author-list:
+  - "Shawn A Zamani"
+  - "Kathleen M McClain"
+  - "Barry I Graubard"
+  - "Linda M Liao"
+  - "Christian C Abnet"
+  - "Michael B Cook"
+  - "Jessica L Petrick"
+---
+
+## The question
+
+Are different types of polyunsaturated fat related to cancers of the head, neck, esophagus and stomach?
+
+## What we did
+
+We followed adults who had completed a detailed food questionnaire.
+
+::: {.numbers}
+468,952
+: participants
+
+15.5 years
+: median follow-up
+:::
+
+## What we found
+
+{{< chart pufa >}}
+
+A high intake of fish that was not fried showed a similar pattern.
+
+## What to keep in mind
+
+Diet was measured by questionnaire. After correction for multiple testing, the trend was clearer for head and neck cancer than for esophageal adenocarcinoma. People who eat more fish may also differ in ways we could not measure.

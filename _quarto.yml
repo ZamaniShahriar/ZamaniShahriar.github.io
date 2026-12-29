@@ -3,20 +3,27 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
+    - "research/*.qmd"
+    - "publications/*.qmd"
+    - "learn/*.qmd"
+    - "cv/*.qmd"
   resources:
     - fonts/
+    - images/favicon.png
 
 metadata-files:
   - data/publications.yml
+  - data/charts.yml
 
 filters:
   - pubs
 
 website:
   title: "Shahriar A. Zamani"
-  description: "Cancer epidemiologist studying how cancers begin and how to find them earlier."
+  description: "Research, publications and CV of Shahriar A. Zamani."
   site-url: https://zamanishahriar.github.io
   image: images/shahriar-zamani.jpg
+  favicon: images/favicon.svg
   open-graph: true
   search: false
   navbar:
@@ -25,6 +32,10 @@ website:
         href: research.qmd
       - text: Publications
         href: publications.qmd
+      - text: Talks
+        href: talks.qmd
+      - text: Learn
+        href: learn.qmd
       - text: CV
         href: cv.qmd
   page-footer:
@@ -35,8 +46,13 @@ format:
   html:
     # The first theme listed is the default. Swap the two blocks to default to light.
     theme:
-      dark: [cosmo, styles/dark.scss, styles/site.scss]
-      light: [cosmo, styles/light.scss, styles/site.scss]
+      dark: [cosmo, styles/dark.scss, styles/site.scss, styles/charts.scss]
+      light: [cosmo, styles/light.scss, styles/site.scss, styles/charts.scss]
     toc: false
     anchor-sections: false
     link-external-newwindow: false
+    # The same icon as an image, for older browsers and phone home screens
+    include-in-header:
+      - text: |
+          <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
+          <link rel="apple-touch-icon" href="/images/favicon.png">

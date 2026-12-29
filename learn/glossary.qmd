@@ -1,0 +1,34 @@
+---
+title: "Glossary"
+subtitle: "Plain definitions of the terms used across this site."
+---
+
+**Adenocarcinoma.** A cancer that starts in cells that make mucus or other fluids.
+
+**Barrett's esophagus.** A change in which the lining of the esophagus becomes more like that of the intestine. Most people who have it never develop cancer.
+
+**Confidence interval.** A range of values that fit the data reasonably well. A wide range means more uncertainty.
+
+**Dysplasia.** Cells that look abnormal under a microscope but have not become cancer.
+
+**Extrachromosomal DNA.** Circles of DNA that sit outside the chromosomes. They can carry extra copies of cancer genes.
+
+**Germline variant.** A change in DNA that a person was born with and that is present in nearly every cell.
+
+**Gray (Gy).** The unit used to measure how much radiation the body absorbs.
+
+**Hazard ratio.** A comparison of how quickly an outcome occurs in two groups. A value of 1 means no difference.
+
+**Homologous recombination.** A precise way for cells to repair DNA when both strands are broken.
+
+**Mosaicism.** Having two or more groups of cells with different DNA in the same person.
+
+**Mutational signature.** The pattern of DNA changes that a particular process leaves in a genome.
+
+**Odds ratio.** A comparison of the odds of an outcome in two groups. A value of 1 means no difference. [Read the explanation](/learn/odds-ratios.qmd).
+
+**Precancer.** Abnormal tissue that may turn into cancer but often does not.
+
+**Somatic variant.** A change in DNA that arises during life, in one cell and its descendants.
+
+**Subsequent neoplasm.** A new tumor in someone who has already had cancer. It is separate from the first cancer and is not a relapse.

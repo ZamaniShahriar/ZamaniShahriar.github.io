@@ -1,0 +1,24 @@
+---
+title: "Reading a mutational signature"
+subtitle: "How the pattern of changes in a tumor's DNA hints at what caused them."
+---
+
+DNA is written in four letters: A, C, G and T. Cells copy billions of them and occasionally make mistakes. A mutational signature is the pattern of mistakes that one process, such as sunlight or tobacco smoke, leaves behind.
+
+## Why there are 96 types of change
+
+There are six basic ways for one letter to change into another, once the two strands of DNA are treated as a pair. The letters on each side matter too. Four choices on the left, four on the right and six changes make 4 × 4 × 6 = 96 types.
+
+Two signatures, SBS17a and SBS17b, dominate esophageal adenocarcinoma. SBS17a is mostly T to C changes. SBS17b is mostly T to G changes. In both, the most common changes are at places where the changed letter is followed by another T.
+
+## What signatures can tell us
+
+- **Causes.** Some match a known exposure, such as ultraviolet light.
+- **Faults in repair.** Others appear when a DNA repair pathway stops working.
+- **Timing.** Comparing precancer with advanced tumors shows which processes were active early.
+
+Many signatures still have no known cause ([Alexandrov and colleagues, *Nature* 2020](https://doi.org/10.1038/s41586-020-1943-3)). SBS17 is one of them.
+
+## Go deeper
+
+[The study of 997 genomes](/publications/mutational-signature-dynamics.qmd) is free to read. You can browse every known signature in the [COSMIC catalog](https://cancer.sanger.ac.uk/signatures/sbs/).

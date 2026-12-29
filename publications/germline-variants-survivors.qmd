@@ -1,0 +1,43 @@
+---
+title: "Germline rare variants in cancer susceptibility genes and subsequent neoplasm risk after childhood cancer"
+author-list:
+  - "Shahriar A Zamani"
+  - "Danielle M Karyadi"
+  - "Stephen W Hartley"
+  - "Todd M Gibson"
+  - "Joshua N Sampson"
+  - "Peter Kraft"
+  - "Stephen J Chanock"
+  - "Lindsay M Morton"
+---
+
+## The question
+
+Do rare inherited variants help explain who develops a new tumor after childhood cancer?
+
+## What we did
+
+We pooled two cohorts of survivors and looked for rare harmful variants in 150 cancer susceptibility genes.
+
+::: {.numbers}
+11,840
+: survivors
+
+2,165
+: developed at least one later tumor (18.3%)
+
+29.7 years
+: median follow-up
+:::
+
+## What we found
+
+Carrying a variant in any dominant susceptibility gene raised the overall risk modestly (odds ratio 1.4, 95% confidence interval 1.3 to 1.6). Risks were higher when the gene matched the cancer.
+
+{{< chart childhood >}}
+
+Carriers tended to develop these tumors at younger ages. Every later glioma among carriers occurred before the age of 35.
+
+## What to keep in mind
+
+Some estimates rest on few carriers. The gene list came from adult cancers, and most participants had European genetic ancestry.

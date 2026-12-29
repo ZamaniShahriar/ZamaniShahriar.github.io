@@ -2,12 +2,15 @@
 // Light theme colours, used when the visitor flips the toggle.
 $body-bg: #fbfcfc;
 $body-color: #1b2225;
-$link-color: #3c6a12;
+$link-color: #b34f00; // deeper orange, so text stays readable on white
 $muted: #58646a;
 $rule: #dbe1e3;
+$panel: #f0f3f4;
+// Chart data. Checked for contrast and color blindness on $panel; re-check if you change them.
+$data: $link-color;
+$data-muted: #7f8a8f;
 $navbar-bg: $body-bg;
 $navbar-fg: $body-color;
 $navbar-hl: $link-color;
 $footer-bg: $body-bg;
 $footer-fg: $muted;
-$spectrum: (#1592c2, #343c40, #d3362e, #a3adb1, #72a533, #dc8d86);

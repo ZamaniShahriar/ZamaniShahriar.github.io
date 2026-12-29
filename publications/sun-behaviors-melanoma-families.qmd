@@ -1,0 +1,74 @@
+---
+title: "Birth cohort-specific trends of sun-related behaviors among individuals from an international consortium of melanoma-prone families"
+author-list:
+  - "John Charles A Lacson"
+  - "Shawn A Zamani"
+  - "Luis Alberto Ribeiro Froes"
+  - "Nandita Mitra"
+  - "Lu Qian"
+  - "Scarlet H Doyle"
+  - "Esther Azizi"
+  - "Claudia Balestrini"
+  - "D Timothy Bishop"
+  - "William Bruno"
+  - "Blanca Carlos-Ortega"
+  - "Francisco Cuellar"
+  - "Anne E Cust"
+  - "David E Elder"
+  - "Anne-Marie Gerdes"
+  - "Paola Ghiorzo"
+  - "Thais C Grazziotin"
+  - "Nelleke A Gruis"
+  - "Johan Hansson"
+  - "Marko Hočevar"
+  - "Veronica Höiom"
+  - "Elizabeth A Holland"
+  - "Christian Ingvar"
+  - "Gilles Landman"
+  - "Alejandra Larre-Borges"
+  - "Graham J Mann"
+  - "Montserrat Molgo"
+  - "Luciana Facure Moredo"
+  - "Håkan Olsson"
+  - "Jacoba J Out-Luiting"
+  - "Barbara Perić"
+  - "Dace Pjanova"
+  - "Susana Puig"
+  - "Julio Salas-Alanis"
+  - "Helen Schmid"
+  - "Karin A W Wadt"
+  - "Julia A Newton-Bishop"
+  - "Peter A Kanetsky"
+  - "GenoMEL Study Group"
+---
+
+## The question
+
+Have families with a strong history of melanoma changed how they behave in the sun?
+
+## What we did
+
+We asked people about sunscreen, time outdoors, sunburn and sunbeds at different points in their lives.
+
+::: {.numbers}
+2,407
+: participants
+
+547
+: families
+
+17
+: centers
+:::
+
+## What we found
+
+{{< chart sun >}}
+
+- Sunscreen use increased in more recent generations.
+- Sunburn became more likely up to those born in the 1950s, and less likely after that.
+- Average time in the sun did not change.
+
+## What to keep in mind
+
+Participants recalled behavior from many years earlier.

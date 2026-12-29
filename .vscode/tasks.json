@@ -8,6 +8,13 @@
       "osx": { "command": "PATH=\"$PATH:/Applications/Positron.app/Contents/Resources/app/quarto/bin\" quarto preview" },
       "group": { "kind": "build", "isDefault": true },
       "problemMatcher": []
+    },
+    {
+      "label": "Check website",
+      "type": "shell",
+      "command": "quarto render && python3 tools/check-site.py",
+      "osx": { "command": "PATH=\"$PATH:/Applications/Positron.app/Contents/Resources/app/quarto/bin\" quarto render && python3 tools/check-site.py" },
+      "problemMatcher": []
     }
   ]
 }

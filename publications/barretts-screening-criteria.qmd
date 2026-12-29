@@ -1,0 +1,30 @@
+---
+title: "Limitations of heartburn and other societies' criteria in Barrett's screening for detecting de novo esophageal adenocarcinoma"
+author-list:
+  - "Tarek Sawas"
+  - "Shawn A Zamani"
+  - "Sarah Killcoyne"
+  - "Andrew Dullea"
+  - "Kenneth K Wang"
+  - "Prasad G Iyer"
+  - "Rebecca C Fitzgerald"
+  - "David A Katzka"
+---
+
+## The question
+
+Most people with esophageal adenocarcinoma were never screened for Barrett's. Are the guidelines part of the reason?
+
+## What we did
+
+We applied screening criteria to 663 US patients and 645 UK patients who already had the cancer, and counted how many would have qualified.
+
+## What we found
+
+The criteria would not have identified 54.9% of US patients and 38.9% of UK patients. Most often, this was because they did not report heartburn.
+
+{{< chart screening >}}
+
+## What to keep in mind
+
+We studied only people who already had cancer. Wider criteria would also bring in many people who will never develop it, and this study did not measure that cost.

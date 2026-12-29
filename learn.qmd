@@ -1,0 +1,8 @@
+---
+title: "Learn the ideas"
+subtitle: "Short explanations on the biology and methods behind my work."
+---
+
+**Who this is for:** this section is mostly for trainees interested in this kind of research. It is not medical advice. If you are worried about your own health, please speak to a clinician.
+
+{{< include /_includes/_learn-list.md >}}

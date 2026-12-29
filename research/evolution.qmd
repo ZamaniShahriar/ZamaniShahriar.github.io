@@ -1,0 +1,77 @@
+---
+title: "Precancer, cancer evolution, and early detection"
+subtitle: "Where cancers come from, how their genomes change, and how we could catch them sooner."
+---
+
+Cancers build up changes in their DNA over many years. Comparing tissue from before, during and after that process shows where a cancer started, and when it could have been caught.
+
+My focus here is esophageal adenocarcinoma, which is usually found late. For esophageal cancer overall, about 22% of people in the United States live five years after diagnosis, compared with 49% when the cancer is found while still localized ([SEER](https://seer.cancer.gov/statfacts/html/esoph.html)).
+
+::: {.pathway}
+1. **Healthy lining**\
+   The esophagus is lined with flat, tough cells
+2. **Barrett's esophagus**\
+   The lining becomes more like that of the intestine, often after years of reflux
+3. **Dysplasia**\
+   Cells look abnormal under the microscope
+4. **Adenocarcinoma**\
+   Cells invade deeper tissue and can spread
+:::
+
+Most people with Barrett's esophagus never develop cancer. [Read the explanation](/learn/barretts-to-cancer.qmd) for more.
+
+## My thesis
+
+About half of people with esophageal adenocarcinoma have visible Barrett's esophagus beside the tumor, and half do not. At the University of Cambridge, I asked whether these are two diseases or one, and why people in the first group tend to live longer.
+
+::: {.numbers}
+3,100
+: people with esophageal adenocarcinoma
+
+950
+: of them with whole-genome sequencing
+
+1,091
+: people with Barrett's esophagus but no cancer
+:::
+
+- **Stage was the clearest difference.** The more advanced the cancer, the less often Barrett's was seen.
+- **The genomes were remarkably similar.** Changes in driver genes, whole-genome doubling and extrachromosomal DNA did not differ between the groups. Tumors with visible Barrett's carried slightly more mutations.
+- **The difference in survival remained.** People with visible Barrett's lived longer even after I accounted for stage, tumor location, smoking, obesity and heartburn (hazard ratio 0.88, 95% confidence interval 0.77 to 0.95). My data did not explain why.
+
+Both groups probably start from Barrett's esophagus, which advanced tumors can overgrow.
+
+[Read the thesis](https://doi.org/10.17863/CAM.96926), *Integrating Epidemiological and Genomic Factors to Inform Outcomes in Barrett's Oesophagus and Oesophageal Adenocarcinoma* (2023).
+
+## One route to esophageal adenocarcinoma
+
+If people without visible Barrett's took a different path to cancer, looking for Barrett's would never find them in time. My colleagues and I tested this in [*Nature Medicine*](/publications/single-pathway-esophageal-adenocarcinoma.qmd), using patients from 25 UK centers and the whole genomes of 710 tumors.
+
+Patients with and without visible Barrett's shared the same risk factors, genomic features and evolutionary paths. Advanced stage was the only factor linked to Barrett's being absent, which suggests that advanced tumors often hide the Barrett's they grew from.
+
+{{< chart stage >}}
+
+Among patients with earlier records, 21 of 166 (12.7%) had a confirmed history of Barrett's that could no longer be seen at diagnosis. The findings suggest a single pathway, and so a clear target for screening.
+
+## Who gets screened?
+
+Guidelines have relied on chronic heartburn to decide who is offered screening. We asked how many patients with this cancer would have qualified.
+
+{{< chart screening >}}
+
+## How the genome changes along the way
+
+Across 997 genomes, from Barrett's to metastatic disease, two [mutational signatures](/learn/mutational-signatures.qmd) called SBS17a and SBS17b dominated. They were linked to *TP53* mutations and to disease progression.
+
+In a separate study of 710 tumors, we looked at how cancer genes such as *ERBB2* and *MYC* are copied many times over, sometimes on circles of DNA outside the chromosomes. This can begin before cancer.
+
+## What we do not know yet
+
+- Barrett's status could not be determined for every patient.
+- We still cannot say which people with Barrett's will go on to develop cancer.
+- We cannot yet explain why visible Barrett's goes with longer survival.
+- The cause of SBS17 has not been settled.
+
+## Papers
+
+{{< pubs area=evolution >}}

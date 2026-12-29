@@ -1,0 +1,45 @@
+---
+title: "Mutational signature dynamics shaping the evolution of oesophageal adenocarcinoma"
+author-list:
+  - "Sujath Abbas"
+  - "Oriol Pich"
+  - "Ginny Devonshire"
+  - "Shahriar A Zamani"
+  - "Annalise Katz-Summercorn"
+  - "Sarah Killcoyne"
+  - "Calvin Cheah"
+  - "Barbara Nutzinger"
+  - "Nicola Grehan"
+  - "Nuria Lopez-Bigas"
+  - "OCCAMS Consortium"
+  - "Rebecca C Fitzgerald"
+  - "Maria Secrier"
+---
+
+## The question
+
+Which processes damage DNA at each stage of esophageal adenocarcinoma?
+
+## What we did
+
+::: {.numbers}
+161
+: Barrett's esophagus genomes
+
+777
+: primary tumor genomes
+
+59
+: metastatic tumor genomes
+:::
+
+## What we found
+
+Two related [signatures](/learn/mutational-signatures.qmd), SBS17a and SBS17b, dominated. They were linked to *TP53* mutations, faster growth, genomic instability and progression.
+
+- DNA repair pathways were altered in up to half of cases.
+- Tumors with faults in base excision repair had a notably poor prognosis.
+
+## What to keep in mind
+
+The cause of SBS17 is still unknown. We found no robust link between signatures and alcohol, acid-reducing drugs or anti-inflammatory drugs. The correlation between SBS17 and smoking was moderate.

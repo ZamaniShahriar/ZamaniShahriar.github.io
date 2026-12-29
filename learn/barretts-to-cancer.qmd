@@ -1,0 +1,35 @@
+---
+title: "From Barrett's esophagus to cancer"
+subtitle: "What Barrett's is, why most people who have it never get cancer, and why it still matters."
+---
+
+The esophagus is lined with flat cells, a little like skin. In some people that lining is replaced by tissue that looks more like the intestine. This is Barrett's esophagus.
+
+::: {.pathway}
+1. **Healthy lining**\
+   Flat cells protect the esophagus
+2. **Barrett's esophagus**\
+   Intestine-like tissue replaces them
+3. **Low-grade dysplasia**\
+   Some cells start to look abnormal
+4. **High-grade dysplasia**\
+   More cells look abnormal, and the risk of cancer is higher
+5. **Adenocarcinoma**\
+   Cells invade the tissue below
+:::
+
+## How common is it?
+
+About 5% of adults in the United States and 1% of people worldwide are estimated to have Barrett's esophagus. Most of them do not develop cancer, and those who do may have had Barrett's for many years first ([NIDDK](https://www.niddk.nih.gov/health-information/digestive-diseases/barretts-esophagus/definition-facts)).
+
+## Why does it matter if most people are fine?
+
+It is a warning that can be seen before cancer exists. Doctors can check people with Barrett's at intervals and treat abnormal areas early. The difficulty is that many people with Barrett's do not know they have it.
+
+## Why do some patients seem to have no Barrett's?
+
+At diagnosis, only about half of people with esophageal adenocarcinoma have visible Barrett's. In our study of 3,100 patients, those with and without it had matching risk factors and tumor genomes. Barrett's was missing more often when the cancer was advanced. The likeliest explanation is that the tumor had grown over it.
+
+## Go deeper
+
+[Precancer, cancer evolution, and early detection](/research/evolution.qmd) describes this research, and the full paper is [free to read](https://doi.org/10.1038/s41591-026-04331-8).

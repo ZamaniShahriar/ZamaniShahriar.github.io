@@ -1,0 +1,35 @@
+---
+title: "A decade of the Oesophageal Cancer Clinical and Molecular Stratification Consortium"
+author-list:
+  - "C J Peters"
+  - "Y Ang"
+  - "F D Ciccarelli"
+  - "H Coles"
+  - "H G Coleman"
+  - "G Contino"
+  - "T Crosby"
+  - "G Devonshire"
+  - "M Eldridge"
+  - "A Freeman"
+  - "N Grehan"
+  - "M McCord"
+  - "B Nutzinger"
+  - "S Zamani"
+  - "S L Parsons"
+  - "R Petty"
+  - "A D Sharrocks"
+  - "R J E Skipworth"
+  - "E C Smyth"
+  - "I Soomro"
+  - "T J Underwood"
+  - "OCCAMS Consortium"
+  - "R C Fitzgerald"
+---
+
+## About this paper
+
+OCCAMS brings together UK hospitals and researchers to collect clinical data and samples from people with esophageal adenocarcinoma. This commentary looks back on its first decade.
+
+## Connection to my work
+
+Much of my doctoral research used OCCAMS data, including the [study of whether there is a single pathway to this cancer](/publications/single-pathway-esophageal-adenocarcinoma.qmd). I also wrote [labkey.occams](https://github.com/ZamaniShahriar/labkey.occams), an R package for the consortium's clinical data.

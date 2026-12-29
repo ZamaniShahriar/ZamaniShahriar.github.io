@@ -1,0 +1,4 @@
+# Applies to every page in this folder
+toc: true
+toc-title: On this page
+body-classes: article

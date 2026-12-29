@@ -1,0 +1,67 @@
+---
+title: "Germline genetics and somatic genomics"
+subtitle: "The variants people inherit, and the changes that arise in a tumor."
+---
+
+Some DNA changes are inherited and present in nearly every cell. Others arise during life and are found in the tumor. I study both. [Read the explanation](/learn/inherited-and-acquired.qmd) for the difference.
+
+## Inherited risk after childhood cancer
+
+More people now live for decades after childhood cancer. They also face a higher risk of a new, unrelated tumor, called a subsequent neoplasm. Radiation and chemotherapy explain part of that risk. I ask how much is inherited.
+
+::: {.numbers}
+11,840
+: survivors in our study of cancer susceptibility genes
+
+150
+: genes examined
+
+29.7 years
+: median follow-up
+:::
+
+The data come from two long-running cohorts, the Childhood Cancer Survivor Study and the St Jude Lifetime Cohort.
+
+## Inherited variants matter most when the gene matches the cancer
+
+Carrying a rare harmful variant in any dominant cancer susceptibility gene raised the overall risk of a later tumor modestly ([odds ratio](/learn/odds-ratios.qmd) 1.4, 95% confidence interval 1.3 to 1.6). Risks were higher when we matched genes to the cancers they are known for.
+
+{{< chart childhood >}}
+
+Carriers also tended to develop these tumors younger.
+
+## Does radiation dose matter?
+
+Homologous recombination is a pathway that cells use to repair broken DNA. About one in ten survivors (10.3%) carried a harmful variant in one of its genes.
+
+{{< chart hrr >}}
+
+The extra risk appeared in body regions outside the treatment field, where the dose was below 10 Gy. We saw no association for tumors in or near the field, or in survivors who had no radiation.
+
+## Losing part of chromosome 22 in thyroid cancer
+
+Papillary thyroid cancer often loses the long arm of chromosome 22. We pooled 1,094 tumors from four studies to learn when this happens.
+
+::: {.numbers}
+50.4%
+: of tumors with a *RAS* point mutation had lost it
+
+70.3%
+: of those where the mutation was in *HRAS*
+
+9.3%
+: of tumors with other drivers
+:::
+
+The loss rarely seems to act alone, and may cooperate with *RAS* mutations.
+
+## What we do not know yet
+
+- Carriers were few for some cancers, so several estimates are imprecise.
+- Most participants had European genetic ancestry. We need studies in more diverse populations.
+- The genes were chosen from research on adult cancers, and may not cover those that matter most in children.
+- How chromosome 22 loss and *RAS* mutations might cooperate in thyroid cancer is still unclear.
+
+## Papers
+
+{{< pubs area=genomics >}}

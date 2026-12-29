@@ -1,0 +1,36 @@
+---
+title: "Other"
+subtitle: "Earlier studies of diet, medicines, sunlight and tobacco."
+---
+
+These studies look at influences on cancer risk that people might be able to change: diet, medicines, sunlight and tobacco.
+
+## Cholesterol-lowering medicines and liver cancer
+
+Statins have been studied often in relation to liver cancer. Other cholesterol medicines have not. Using UK primary care records, we compared 3,719 people with liver cancer to 14,876 people without it.
+
+{{< chart liver >}}
+
+Cholesterol absorption inhibitors followed the same pattern as statins. Bile acid sequestrants were associated with a higher risk, but the results were inconsistent once we accounted for diabetes and chronic liver disease. They are often prescribed to people who already have other illnesses, so the medicine may not be the cause.
+
+## Omega-3 fats and upper digestive tract cancers
+
+We followed 468,952 adults in the NIH-AARP Diet and Health Study for a median of 15.5 years. Those who ate the most long-chain omega-3 fats had roughly 20% lower risks of two cancers.
+
+{{< chart pufa >}}
+
+## Sun, sunbeds and melanoma-prone families
+
+We surveyed 2,407 people from 547 families with several cases of melanoma. Sunscreen use rose in recent generations, but time in the sun did not fall.
+
+{{< chart sun >}}
+
+## What we do not know yet
+
+- These studies observe people as they are. They cannot rule out other differences between groups.
+- Diet and sun exposure were reported from memory.
+- Whether changing any of these exposures would prevent cancer needs trials or other designs.
+
+## Papers
+
+{{< pubs area=other >}}

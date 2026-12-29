@@ -1,0 +1,46 @@
+---
+title: "Somatic copy number deletion of chromosome 22q in papillary thyroid carcinoma"
+author-list:
+  - "Olivia W Lee"
+  - "Danielle M Karyadi"
+  - "Stephen W Hartley"
+  - "Weyin Zhou"
+  - "Mitchell J Machiela"
+  - "Shahriar A Zamani"
+  - "Liudmyla Yu Zurnadzhy"
+  - "John N Weinstein"
+  - "Young Joo Park"
+  - "Jeong-Sun Seo"
+  - "Gerry A Thomas"
+  - "Tetiana I Bogdanova"
+  - "Mykola D Tronko"
+  - "Lindsay M Morton"
+  - "Stephen J Chanock"
+---
+
+## The question
+
+Loss of the long arm of chromosome 22, called 22q, is the most frequent recurrent copy number change in papillary thyroid cancer. What role does it play?
+
+## What we did
+
+We pooled genomic data on 1,094 primary tumors from four published studies.
+
+## What we found
+
+::: {.numbers}
+50.4%
+: of tumors with a *RAS* point mutation had lost 22q
+
+70.3%
+: of tumors with an *HRAS* mutation
+
+9.3%
+: of tumors with other drivers
+:::
+
+In 86% of tumors with the loss, the whole arm was affected. Most genes on chromosome 22 were less active in these tumors.
+
+## Why it matters
+
+The loss is unlikely to drive thyroid cancer alone. It may work together with other changes, especially *RAS* mutations.

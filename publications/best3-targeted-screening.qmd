@@ -1,0 +1,19 @@
+---
+title: "Targeted screening for Barrett's esophagus and esophageal cancer: post hoc analysis from the randomized BEST3 trial"
+author-list:
+  - "W Keith Tan"
+  - "Roberta Maroni"
+  - "Judith Offman"
+  - "Shahriar A Zamani"
+  - "BEST3 Trial Team"
+  - "Peter D Sasieni"
+  - "Rebecca C Fitzgerald"
+---
+
+## Background
+
+BEST3 was a randomized trial in UK primary care. Patients taking medicine for reflux were offered the Cytosponge, a small sponge on a thread that is swallowed and pulled back to collect cells. The offer led to [more diagnoses of Barrett's esophagus](https://doi.org/10.1016/S0140-6736(20)31099-0) than usual care.
+
+## This paper
+
+This research letter is a post hoc analysis of the trial, which means it was planned after the main results were known. It looks at targeted screening for Barrett's esophagus and esophageal cancer.

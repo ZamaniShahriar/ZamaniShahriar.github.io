@@ -1,0 +1,41 @@
+---
+title: "Disentangling oncogenic amplicons in esophageal adenocarcinoma"
+author-list:
+  - "Alvin Wei Tian Ng"
+  - "Dylan Peter McClurg"
+  - "Ben Wesley"
+  - "Shahriar A Zamani"
+  - "Emily Black"
+  - "Ahmad Miremadi"
+  - "Olivier Giger"
+  - "Rogier Ten Hoopen"
+  - "Ginny Devonshire"
+  - "Aisling M Redmond"
+  - "Nicola Grehan"
+  - "Sriganesh Jammula"
+  - "Adrienn Blasko"
+  - "Xiaodun Li"
+  - "Samuel Aparicio"
+  - "Simon Tavaré"
+  - "Oesophageal Cancer Clinical and Molecular Stratification (OCCAMS) Consortium"
+  - "Karol Nowicki-Osuch"
+  - "Rebecca C Fitzgerald"
+---
+
+## The question
+
+Esophageal adenocarcinoma often carries many extra copies of genes that drive cancer. How do those copies arise?
+
+## What we did
+
+We analyzed short-read sequencing from 710 tumors, long-read sequencing from nine, and organoids grown from patients' cells.
+
+## What we found
+
+- *ERBB2*, *MYC*, *MDM2* and *HMGA2* were the genes most often amplified on extrachromosomal DNA, circles that sit outside the chromosomes.
+- Among 82 tumors with *ERBB2* amplified, 52% had it on extrachromosomal DNA. In 30%, it came from repeated cycles of chromosomes breaking and fusing.
+- Some amplified regions were shared between a precancerous biopsy and a late-stage tumor from the same patient, so this can begin before cancer.
+
+## What to keep in mind
+
+Even long reads did not always span a whole circle, so some structures remain incomplete. The journal also published an [author correction](https://doi.org/10.1038/s41467-024-48912-y).

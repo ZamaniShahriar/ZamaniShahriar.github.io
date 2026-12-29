@@ -1,0 +1,36 @@
+---
+title: "Use of cholesterol-lowering medications in relation to risk of primary liver cancer in the Clinical Practice Research Datalink"
+author-list:
+  - "Shahriar A Zamani"
+  - "Barry I Graubard"
+  - "Marianne Hyer"
+  - "Emily Carver"
+  - "Jessica L Petrick"
+  - "Katherine A McGlynn"
+---
+
+## The question
+
+Statins have been widely studied in relation to liver cancer. What about the other medicines that lower cholesterol?
+
+## What we did
+
+We compared the prescriptions of two groups in a database of UK primary care records.
+
+::: {.numbers}
+3,719
+: people with primary liver cancer
+
+14,876
+: matched people without it
+:::
+
+## What we found
+
+{{< chart liver >}}
+
+Cholesterol absorption inhibitors were associated with a lower risk, including when we took diabetes and chronic liver disease into account. Bile acid sequestrants were associated with a higher risk, but not consistently in those further analyses.
+
+## What to keep in mind
+
+This was an observational study. People prescribed bile acid sequestrants often have other illnesses, which may explain the higher risk. Nobody should start or stop a medicine because of it.

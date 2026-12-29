@@ -1,46 +1,44 @@
 ---
-pagetitle: "Shahriar A. Zamani, cancer epidemiologist"
+title: "Shahriar A. Zamani"
+subtitle: 'Pronounced "shah-ree-are", he/him'
+pagetitle: "Shahriar A. Zamani"
+body-classes: home
+# Shown under the site name in search results and shared links
+description-meta: "My work focuses on how cancers begin, and how that knowledge can help us prevent them and find them earlier."
+open-graph:
+  description: "My work focuses on how cancers begin, and how that knowledge can help us prevent them and find them earlier."
+
 ---
 
 ::: {.intro}
 ::: {.about}
-# Shahriar A. Zamani
-
 ::: {.lede}
-I study how cancers begin, and how that knowledge can help us prevent them and find them earlier.
+My work focuses on how cancers begin, and how that knowledge can help us prevent them and find them earlier.
 :::
 
-I am a postdoctoral Cancer Prevention Fellow at the [National Cancer Institute](https://dceg.cancer.gov/), where I combine epidemiology with germline and somatic genomics. I completed my Ph.D. in oncology at the University of Cambridge with [Rebecca Fitzgerald](https://www.earlycancer.cam.ac.uk/professor-rebecca-fitzgerald-obe-fmedsci) at the Early Cancer Institute. [My thesis](https://doi.org/10.17863/CAM.96926) examined the etiology and early detection of esophageal adenocarcinoma and its precursor, Barrett's esophagus.
+I am a Cancer Prevention Fellow at the [National Cancer Institute](https://dceg.cancer.gov/). With [Mitchell Machiela](https://dceg.cancer.gov/about/staff-directory/machiela-mitchell), I study what happens when cells lose an [X chromosome](/research/x-chromosome-loss.qmd), and how that loss relates to solid tumors, including breast cancer.
 
-I also care about structural inequities and health disparities as public health problems. I enjoy teaching and mentoring future scientists, and outside work I am an avid runner and photographer.
-
-::: {.profiles}
-[Email](mailto:shahriar.zamani@nih.gov)
-[Google Scholar](https://scholar.google.com/citations?user=Fe5SoeUAAAAJ&hl=en)
-[ORCID](https://orcid.org/0000-0001-8622-5013)
-[GitHub](https://github.com/ZamaniShahriar)
-[LinkedIn](https://linkedin.com/in/zamani-shahriar/)
-:::
+Earlier, I studied [inherited variants](/research/germline-genetics.qmd) and new cancers after childhood cancer. My Ph.D. at the University of Cambridge explored the [origins](https://doi.org/10.17863/CAM.96926) and [evolution](/research/evolution.qmd) of esophageal cancer.
 :::
 
 ::: {.portrait}
-![](images/shahriar-zamani.jpg){fig-alt="Shahriar Zamani, smiling, wearing glasses and a grey button-down shirt"}
+![](images/shahriar-zamani.jpg){fig-alt="Shahriar Zamani, smiling, wearing glasses and a light green button-down shirt"}
+
+{{< include /_includes/_profile-links.md >}}
 :::
 :::
 
-::: {.signature}
-{{< include _includes/spectrum.html >}}
+## Questions I work on
 
-Mutational signatures SBS17a (top) and SBS17b (bottom), which dominate the mutational landscape of [esophageal adenocarcinoma](https://doi.org/10.1038/s41467-023-39957-6). Each bar is one of 96 mutation types. Data: [COSMIC v3.4](https://cancer.sanger.ac.uk/signatures/sbs/).
-:::
+{{< areas >}}
 
 ## News
 
-[May 2026]{.when} [New paper in *JNCI Cancer Spectrum*](https://doi.org/10.1093/jncics/pkag030) on DNA repair variants and later cancers in survivors of childhood cancer.
+[May 2026]{.when} New paper in *JNCI Cancer Spectrum* on DNA repair variants and later cancers in survivors of childhood cancer. [Read the summary](/publications/hrr-variants-survivors.qmd).
 
-[April 2026]{.when} Our *Nature Medicine* study points to Barrett's esophagus as the single pathway to esophageal adenocarcinoma. [Read the Cambridge news story](https://www.cam.ac.uk/research/news/scientists-confirm-precursor-to-commonest-form-of-oesophageal-cancer-offering-opportunities-to-catch).
+[April 2026]{.when} Our *Nature Medicine* study points to Barrett's esophagus as the single pathway to esophageal adenocarcinoma. [Cambridge news story](https://www.cam.ac.uk/research/news/scientists-confirm-precursor-to-commonest-form-of-oesophageal-cancer-offering-opportunities-to-catch).
 
-[December 2025]{.when} [Paper in *JNCI*](https://doi.org/10.1093/jnci/djaf260) on inherited cancer susceptibility genes and later cancers after childhood cancer.
+[December 2025]{.when} Paper in *JNCI* on inherited cancer susceptibility genes and later cancers after childhood cancer. [Read the summary](/publications/germline-variants-survivors.qmd).
 
 ## Selected publications
 

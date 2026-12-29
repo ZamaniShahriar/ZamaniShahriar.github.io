@@ -3,32 +3,16 @@ title: "Research"
 subtitle: "I use large cohorts and tumor genomes to ask who develops cancer, by what route, and when we could have intervened."
 ---
 
-## Precancer and early detection
+{{< areas >}}
 
-Esophageal adenocarcinoma is usually found late. Its presumed precursor, Barrett's esophagus, is seen in only about half of cases, which raised the question of whether some tumors arise another way.
+## My work involves
 
-We compared clinical data from 3,100 patients, and whole genomes from 710 of them, with and without visible Barrett's. The two groups shared the same risk factors, genomic features and evolutionary paths. Advanced stage was the only factor linked to Barrett's being absent. The [findings](https://doi.org/10.1038/s41591-026-04331-8) suggest a single pathway to this cancer, and so a clear target for screening.
+::: {.two-columns}
+**Large cohorts.** Studies that follow people for decades, pooled consortium data and national health records.
 
-Related work showed that heartburn-based screening guidelines [miss a large share of cases](https://doi.org/10.1016/j.cgh.2021.10.039), and traced [mutational processes](https://doi.org/10.1038/s41467-023-39957-6) and [oncogene amplification](https://doi.org/10.1038/s41467-024-47619-4) from precancer to advanced disease.
+**Germline genomics.** Rare and common inherited variants, and whether carriers develop cancer more often.
 
-## Inherited risk after childhood cancer
+**Somatic genomics.** Whole-genome sequencing of tumors and precancers to reconstruct what happened before diagnosis.
 
-Survivors of childhood cancer face a higher risk of new tumors later in life. In a pooled study of 11,840 survivors, those carrying rare inherited variants in genes tied to a specific cancer were [more likely to develop that cancer](https://doi.org/10.1093/jnci/djaf260), often at a younger age.
-
-A [follow-up study](https://doi.org/10.1093/jncics/pkag030) focused on homologous recombination, a DNA repair pathway. Variants raised the risk of radiation-related tumors that arose well away from the treatment field, but not of those in or near it. Results like these could help tailor long-term follow-up.
-
-## Mosaic chromosome loss
-
-As people age, some of their cells lose a sex chromosome. With [Mitchell Machiela](https://dceg.cancer.gov/about/staff-directory/machiela-mitchell) at the National Cancer Institute, I am studying mosaic loss of the X chromosome and its relationship to solid tumors, including breast cancer.
-
-## Diet, medication and behavior
-
-I also study exposures that people and clinicians can change:
-
-- [Cholesterol-lowering medications and liver cancer](https://doi.org/10.1002/cncr.35436) in UK primary care records
-- [Polyunsaturated fat, fish and upper gastrointestinal cancers](https://doi.org/10.1093/aje/kwaa024) in the NIH–AARP Diet and Health Study
-- [Sun-related behavior across generations](https://doi.org/10.1186/s12889-021-10424-5) in melanoma-prone families
-
-## Software
-
-[labkey.occams](https://github.com/ZamaniShahriar/labkey.occams) is an R package for accessing and cleaning clinical data from the OCCAMS esophageal cancer consortium.
+**Software.** [labkey.occams](https://github.com/ZamaniShahriar/labkey.occams) is an R package my postdoc mentor (Dr. Sarah Killcoyne) and I wrote for accessing and cleaning clinical data from the UK-based [OCCAMS oesophageal cancer consortium](https://www.occams.org.uk).
+:::

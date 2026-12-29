@@ -1,0 +1,4 @@
+# Applies to every page in this folder
+body-classes: paper
+filters:
+  - ../_extensions/pubs/paper-page.lua

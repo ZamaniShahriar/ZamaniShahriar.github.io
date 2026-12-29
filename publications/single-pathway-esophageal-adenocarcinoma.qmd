@@ -1,0 +1,55 @@
+---
+title: "Integrated epidemiological and molecular data inform the relationship between precancer and cancer states of esophageal adenocarcinoma"
+author-list:
+  - "Shahriar A Zamani"
+  - "Lianlian Wu"
+  - "Emily L Black"
+  - "Alexander Bartram"
+  - "Alvin W T Ng"
+  - "Maria Secrier"
+  - "Jacqueline D Perelman"
+  - "Ahsen Ustaoglu"
+  - "Emma Ococks"
+  - "Daniel Jacobson"
+  - "Ginny Devonshire"
+  - "Nicola Grehan"
+  - "Barbara Nützinger"
+  - "Adam Freeman"
+  - "Ahmad Miremadi"
+  - "Maria O'Donovan"
+  - "Alexander M Frankell"
+  - "Sarah Killcoyne"
+  - "Oesophageal Cancer Clinical and Molecular Stratification (OCCAMS) Consortium"
+  - "Helen G Coleman"
+  - "Rebecca C Fitzgerald"
+---
+
+## The question
+
+Barrett's esophagus is thought to come before esophageal adenocarcinoma, yet it is seen in only about half of patients. Is there a second route to this cancer, or is the Barrett's simply missed?
+
+## What we did
+
+We compared patients with and without visible Barrett's in a prospective UK cohort.
+
+::: {.numbers}
+3,100
+: patients with clinical and risk factor data
+
+710
+: patients with whole-genome sequencing
+
+87
+: patients with several samples each, 380 in total
+:::
+
+## What we found
+
+- Both groups shared risk factors, early molecular features of Barrett's and similar evolutionary paths.
+- Advanced stage was the only variable associated with Barrett's being absent.
+
+{{< chart stage >}}
+
+## What to keep in mind
+
+Barrett's status could not be determined in every patient. Records of earlier surveillance were incomplete.

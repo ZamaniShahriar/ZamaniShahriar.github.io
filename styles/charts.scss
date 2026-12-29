@@ -1,0 +1,77 @@
+/*-- scss:rules --*/
+// Charts drawn by _extensions/charts/charts.lua, and the odds ratio tool
+
+.chart { container-type: inline-size; margin: 2.25rem 0; padding: 1.4rem 1.5rem; border-radius: 8px; background: $panel; font-size: .925rem; line-height: 1.45; }
+.chart p { max-width: none; }
+.chart figcaption { margin: 0 0 1.1rem; color: $muted; font-size: .925rem; }
+.chart figcaption strong { display: block; color: $body-color; font-size: 1.08rem; line-height: 1.35; margin-bottom: .2rem; text-wrap: balance; }
+.chart figcaption span { display: block; }
+.chart-note { margin: 1.1rem 0 0; color: $muted; font-size: .85rem; }
+
+.chart-legend { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; margin: 0 0 .9rem; color: $muted; }
+.chart-legend i { display: inline-block; width: .7rem; height: .7rem; margin-right: .45rem; border-radius: 50%; background: $data; }
+.chart-legend i.muted { background: $data-muted; }
+
+// Estimates and before-and-after charts
+.chart-row { display: grid; grid-template-columns: minmax(6rem, 10rem) minmax(0, 1fr) 9.25rem; gap: 1rem; align-items: center; min-height: 2.3rem; }
+.chart-value { color: $muted; white-space: nowrap; }
+.chart-value b { color: $body-color; }
+.chart-plot { position: relative; display: block; height: 2.3rem; }
+.chart-plot i { position: absolute; }
+.chart-plot .ref { top: 0; bottom: 0; border-left: 1.5px dashed $muted; }
+.chart-plot .ci { top: 50%; height: 2px; margin-top: -1px; border-radius: 2px; background: $data; }
+.chart-plot .ci.soft { opacity: .5; }
+.chart-plot .dot { top: 50%; width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border-radius: 50%; background: $data; box-shadow: 0 0 0 2px $panel; }
+.chart-plot .dot.muted { background: $data-muted; }
+.chart-row .chart-label { padding-block: .35rem; line-height: 1.35; } // keeps two-line labels apart
+.chart-axis, .chart-ends { min-height: 1.5rem; font-size: .8rem; color: $muted; }
+.chart-axis .chart-plot, .chart-ends .chart-plot { height: 1.5rem; }
+.chart-axis .chart-plot { border-top: 1px solid $rule; }
+.chart-axis em { position: absolute; top: .25rem; transform: translateX(-50%); font-style: normal; }
+.chart-ends .chart-plot { display: flex; justify-content: space-between; white-space: nowrap; }
+
+// Lines over time
+.trend { padding: .5rem 2rem 0 2.75rem; }
+.trend-plot { position: relative; height: 14rem; }
+.trend-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.trend-plot polyline { fill: none; stroke: $data; stroke-width: 2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.trend-plot polyline.muted { stroke: $data-muted; }
+.trend-plot .grid { position: absolute; left: 0; right: 0; border-top: 1px solid $rule; }
+.trend-plot .grid em { position: absolute; right: 100%; margin-right: .6rem; transform: translateY(-50%); font-style: normal; font-size: .8rem; color: $muted; }
+.point { position: absolute; width: 24px; height: 24px; margin: 0 0 -12px -12px; border-radius: 50%; }
+.point::after { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: $data; box-shadow: 0 0 0 2px $panel; }
+.point.muted::after { background: $data-muted; }
+.point b { display: none; position: absolute; bottom: 100%; left: 50%; z-index: 2; transform: translateX(-50%); padding: .2rem .5rem; border-radius: 5px; background: $body-color; color: $body-bg; font-size: .8rem; white-space: nowrap; }
+.point:hover b, .point:focus b { display: block; }
+.trend-x { position: relative; height: 1.9rem; font-size: .8rem; color: $muted; }
+.trend-x span { position: absolute; top: .6rem; transform: translateX(-50%); white-space: nowrap; }
+.chart-table { margin-top: .75rem; }
+.chart-table > summary { cursor: pointer; color: $body-color; }
+.chart-table table { width: auto; margin: .6rem 0 0; }
+.chart-table :is(th, td) { padding: .2rem 1.5rem .2rem 0; text-align: left; }
+
+// Odds ratio tool
+.risk-sliders, .risk-dots { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2rem; }
+.risk-sliders { margin-bottom: 1.5rem; }
+.risk-sliders input { display: block; width: 100%; height: 24px; margin-top: .3rem; accent-color: $data; }
+.risk-sliders output { font-weight: 650; }
+.risk-dots p { margin: 0 0 .6rem; }
+.dots { display: grid; grid-template-columns: repeat(20, 1fr); gap: 4px; }
+.dots i { aspect-ratio: 1; border-radius: 50%; background: mix($muted, $panel, 30%); }
+.dots i.on { background: $data; }
+
+// Stack the parts when the chart itself is narrow, on any screen
+@container (max-width: 600px) {
+  .chart-row { grid-template-columns: minmax(0, 1fr) auto; gap: 0 .75rem; padding-top: .45rem; }
+  .chart-row .chart-plot { grid-column: 1 / -1; order: 3; height: 1.7rem; }
+  .chart-row .chart-label { padding-block: 0; }
+  .chart-row.chart-axis, .chart-row.chart-ends { padding-top: 0; }
+  .chart-row.chart-axis .chart-plot, .chart-row.chart-ends .chart-plot { height: 1.5rem; }
+  .chart-axis :is(.chart-label, .chart-value), .chart-ends :is(.chart-label, .chart-value) { display: none; }
+  .risk-sliders, .risk-dots { grid-template-columns: minmax(0, 1fr); }
+  .trend { padding-right: 1rem; }
+  .trend-x span:nth-child(even) { display: none; }
+}
+
+// Quarto's own figure styles add space that these charts do not need
+figure.chart > * { text-align: left; }
