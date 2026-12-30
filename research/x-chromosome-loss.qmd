@@ -1,6 +1,8 @@
 ---
 title: "X chromosome loss"
 subtitle: "What happens when some of a woman's cells lose an X chromosome."
+# Replace the text under "Current research" when there are results to share. When the first paper is out,
+# give it `area: x-chromosome` in data/publications.yml and add a "Papers" section, as on the other research pages.
 ---
 
 A cell that divides sometimes passes on the wrong number of chromosomes. If a cell that lost one survives and multiplies, the person ends up with a mix of cells. This is called mosaicism.
@@ -25,10 +27,6 @@ A study of 883,574 women in eight biobanks found this loss in 12% of them, and l
 Its links with solid tumors are less clear.
 
 ## Current research
-
-<!-- Holding section. Replace this text when there are results to share. When the first
-     paper is out, give it `area: x-chromosome` in data/publications.yml and add
-     a "Papers" section here with the pubs shortcode, as on the other research pages. -->
 
 With [Mitchell Machiela](https://dceg.cancer.gov/about/staff-directory/machiela-mitchell) at the National Cancer Institute, I am studying how loss of the X chromosome relates to solid tumors, including breast cancer.
 

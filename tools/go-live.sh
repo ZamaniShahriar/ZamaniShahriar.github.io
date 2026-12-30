@@ -49,7 +49,11 @@ for _ in {1..30}; do run=$(newest); [ "$run" != "$before" ] && break; sleep 2; d
 gh run watch "$run" --exit-status --interval 5 >/dev/null || stop "The build failed. See https://github.com/$repo/actions"
 
 for _ in {1..30}; do
-  if curl -sfL -o /dev/null "$url"; then echo "LIVE: $url"; open "$url"; exit 0; fi
+  if curl -sfL -o /dev/null "$url"; then
+    echo "LIVE: $url"; open "$url"
+    python3 tools/check-live.py || stop "The site is online, but the lines above need a look. See 'If something looks wrong' in the README."
+    exit 0
+  fi
   sleep 5
 done
 stop "Published, but $url is not answering yet. Try it in a few minutes, or run this again."

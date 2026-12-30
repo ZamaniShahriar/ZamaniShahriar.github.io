@@ -2,7 +2,7 @@
 -- {{< pubs selected=true >}}   only papers marked `selected: true`
 -- {{< pubs area=evolution >}}  short list for one research area
 -- {{< pubs style=cv >}}        compact numbered list (CV page and PDF)
--- {{< areas >}}                the research area cards
+-- {{< areas >}}                the research area cards (level=2 when no heading comes before them)
 -- Papers and research areas come from data/publications.yml.
 local str = pandoc.utils.stringify
 
@@ -63,14 +63,15 @@ local function filter_buttons(areas, papers)
 end
 
 return {
-  ["areas"] = function(_, _, meta)
+  ["areas"] = function(_, kwargs, meta)
+    local level = tonumber(str(kwargs.level or "")) or 3
     local cards, minor = pandoc.Blocks{}, pandoc.Blocks{}
     for _, a in ipairs(meta["research-areas"]) do
       local link = pandoc.Link(str(a.name), str(a.page))
       if a.minor then
         minor:insert(para("area-minor", pandoc.Inlines{ link, pandoc.Str(": " .. str(a.question)) }))
       else
-        cards:insert(pandoc.Div({ pandoc.Header(3, link), pandoc.Para(str(a.question)) }, { class = "area" }))
+        cards:insert(pandoc.Div({ pandoc.Header(level, link), pandoc.Para(str(a.question)) }, { class = "area" }))
       end
     end
     local out = pandoc.Blocks{ pandoc.Div(cards, { class = "areas" }) }

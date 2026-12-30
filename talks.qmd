@@ -1,5 +1,8 @@
 ---
 title: "Talks and posters"
+description-meta: "Talks and posters by Shahriar A. Zamani."
+open-graph:
+  description: "Talks and posters by Shahriar A. Zamani."
 ---
 
 {{< include /_includes/_talks.md >}}

@@ -6,7 +6,7 @@ My academic website, built with [Quarto](https://quarto.org). Pages are plain te
 
 1.  **Open:** in Positron, choose **File \> Open Folder** and pick this folder.
 2.  **Preview:** press **Cmd+Shift+B**. The site opens in your browser and refreshes when you save. Run only one preview at a time.
-3.  **Check:** stop the preview (**Ctrl+C** in its terminal), then choose **Terminal \> Run Task \> Check website**. A line starting with `OK` means every page, paper, chart and link is in place.
+3.  **Check:** stop the preview (**Ctrl+C** in its terminal), then choose **Terminal \> Run Task \> Check website**. Two lines starting with `OK` mean every page, paper, chart and link is in place, and that the pages look right in Chrome on phones and computers, in both themes. A line starting with `PROBLEM` names the page and what is wrong.
 4.  **Publish:** open the Source Control panel, type a short message, and click **Commit**, then **Sync Changes**. GitHub rebuilds the site in a minute or two.
 
 While the repository is private, step 4 saves your work to GitHub and tests that it builds, but nothing goes online.
@@ -17,6 +17,7 @@ Do this once. It makes everything here public, including past versions of every 
 
 1.  Commit and sync your last edits (step 4 above), and give GitHub a minute or two to build them.
 2.  Choose **Terminal \> Run Task \> Go live**. It checks that everything is ready and changes nothing until you type `publish`. To check without publishing, press **Return** instead.
+3.  When the site opens, the task checks every page on it. To repeat that check later, choose **Terminal \> Run Task \> Check live site**.
 
 To do it by hand on github.com: make the repository public (**Settings \> General \> Danger Zone**), set **Settings \> Pages \> Source** to **GitHub Actions**, then choose **Actions \> Build and publish website \> Run workflow**.
 
@@ -41,6 +42,7 @@ The site will be at <https://zamanishahriar.github.io>. From then on, step 4 abo
 | Site name, menu, footer | `_quarto.yml` |
 | Colors | `styles/dark.scss`, `styles/light.scss` |
 | Layout and type | `styles/site.scss`, `styles/charts.scss` |
+| A page's description in search results | its `subtitle`, or add `description-meta: "..."` at the top of the page |
 
 ## Common jobs
 
@@ -99,6 +101,12 @@ Keep the full version in `private/`, which Git ignores.
 - **The check lists problems.** Each line names the file and what is missing.
 - **The published site did not change.** Open the **Actions** tab on GitHub. A red cross means the build stopped, and the previous version of the site stays online.
 - **You want to undo an edit you have not committed.** In Source Control, right-click the file and choose **Discard Changes**.
+- **You want to undo your last update after publishing it.** In a terminal, run `git revert --no-edit HEAD`, then click **Sync Changes**. This adds a new version without that update, so nothing is lost.
+- **GitHub shows a warning on a build.** The browser checks found something. The site was still published.
+
+### Take the website offline
+
+On GitHub, open **Settings \> Pages**. Next to "Your site is live at", open the **…** menu and choose **Unpublish site**. The repository stays public, so if something private got out, also make it private under **Settings \> General \> Danger Zone**. To bring the site back, run the **Go live** task again.
 
 ## Special pieces
 

@@ -12,6 +12,7 @@ function Pandoc(doc)
 
   local url = "https://doi.org/" .. str(p.doi)
   doc.meta.subtitle = pandoc.MetaInlines{ pandoc.Str(str(p.summary)) }
+  doc.meta["description-meta"] = doc.meta["description-meta"] or pandoc.MetaString(str(p.summary)) -- for search engines
 
   local info = pandoc.Inlines{ pandoc.Emph{ pandoc.Str(str(p.journal)) }, pandoc.Str(", " .. str(p.month) .. " " .. str(p.year)) }
   if p.note then info:extend{ pandoc.LineBreak(), pandoc.Str(str(p.note)) } end

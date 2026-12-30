@@ -1,6 +1,9 @@
 ---
 title: "Publications"
 subtitle: "Papers published before 2023 are listed under Shawn A. Zamani or Shahriar Zamani."
+description-meta: "Papers by Shahriar A. Zamani, each with a short summary."
+open-graph:
+  description: "Papers by Shahriar A. Zamani, each with a short summary."
 ---
 
 Each title opens a short summary. The full list is also on [Google Scholar](https://scholar.google.com/citations?user=Fe5SoeUAAAAJ&hl=en) and [My NCBI](https://www.ncbi.nlm.nih.gov/myncbi/shahriar.zamani.1/bibliography/public/).

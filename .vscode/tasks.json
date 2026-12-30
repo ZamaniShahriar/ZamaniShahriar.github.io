@@ -12,8 +12,8 @@
     {
       "label": "Check website",
       "type": "shell",
-      "command": "quarto render && python3 tools/check-site.py",
-      "osx": { "command": "PATH=\"$PATH:/Applications/Positron.app/Contents/Resources/app/quarto/bin\" quarto render && python3 tools/check-site.py" },
+      "command": "quarto render && python3 tools/check-site.py && quarto run tools/check-browser.ts",
+      "osx": { "command": "PATH=\"$PATH:/Applications/Positron.app/Contents/Resources/app/quarto/bin\" quarto render && python3 tools/check-site.py && quarto run tools/check-browser.ts" },
       "problemMatcher": []
     },
     {
@@ -21,6 +21,12 @@
       "type": "shell",
       "command": "bash tools/go-live.sh",
       "presentation": { "focus": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Check live site",
+      "type": "shell",
+      "command": "python3 tools/check-live.py",
       "problemMatcher": []
     }
   ]

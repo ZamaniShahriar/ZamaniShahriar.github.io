@@ -21,6 +21,10 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      # Problems show up as warnings on the run page. They never stop the site from being published.
+      - run: quarto run tools/check-browser.ts
+        continue-on-error: true
+        timeout-minutes: 5
   deploy:
     # GitHub Pages needs a public repository on the free plan
     if: ${{ !github.event.repository.private }}

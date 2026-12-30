@@ -3,7 +3,7 @@ title: "Research"
 subtitle: "I use large cohorts and tumor genomes to ask who develops cancer, by what route, and when we could have intervened."
 ---
 
-{{< areas >}}
+{{< areas level=2 >}}
 
 ## My work involves
 

@@ -6,3 +6,4 @@ contributes:
     - pubs.lua
   filters:
     - when.lua
+    - describe.lua

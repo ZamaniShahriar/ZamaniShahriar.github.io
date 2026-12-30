@@ -51,8 +51,9 @@ format:
     toc: false
     anchor-sections: false
     link-external-newwindow: false
-    # The same icon as an image, for older browsers and phone home screens
+    # Load the typeface early, so text does not jump. Then the icon as an image, for older browsers and phones
     include-in-header:
       - text: |
+          <link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
           <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
           <link rel="apple-touch-icon" href="/images/favicon.png">

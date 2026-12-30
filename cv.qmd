@@ -1,5 +1,8 @@
 ---
 title: "Curriculum vitae"
+description-meta: "Curriculum vitae of Shahriar A. Zamani, to read online or download as a PDF."
+open-graph:
+  description: "Curriculum vitae of Shahriar A. Zamani, to read online or download as a PDF."
 ---
 
 [Download the CV (PDF)](cv/shahriar-zamani-cv.pdf){download="shahriar-zamani-cv.pdf"} [[Open the CV](cv/shahriar-zamani-cv.pdf)]{.cv-open}
