@@ -15,6 +15,13 @@
       "command": "quarto render && python3 tools/check-site.py",
       "osx": { "command": "PATH=\"$PATH:/Applications/Positron.app/Contents/Resources/app/quarto/bin\" quarto render && python3 tools/check-site.py" },
       "problemMatcher": []
+    },
+    {
+      "label": "Go live",
+      "type": "shell",
+      "command": "bash tools/go-live.sh",
+      "presentation": { "focus": true },
+      "problemMatcher": []
     }
   ]
 }

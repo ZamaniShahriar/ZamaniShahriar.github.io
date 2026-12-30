@@ -13,11 +13,12 @@ While the repository is private, step 4 saves your work to GitHub and tests that
 
 ## Go live for the first time
 
-Do this once, on the repository's page on github.com. It makes everything here public, including past versions of every file.
+Do this once. It makes everything here public, including past versions of every file.
 
-1.  **Settings \> General \> Danger Zone \> Change visibility**, and choose public.
-2.  **Settings \> Pages**, and set **Source** to **GitHub Actions**.
-3.  **Actions \> Build and publish website \> Run workflow**.
+1.  Commit and sync your last edits (step 4 above), and give GitHub a minute or two to build them.
+2.  Choose **Terminal \> Run Task \> Go live**. It checks that everything is ready and changes nothing until you type `publish`. To check without publishing, press **Return** instead.
+
+To do it by hand on github.com: make the repository public (**Settings \> General \> Danger Zone**), set **Settings \> Pages \> Source** to **GitHub Actions**, then choose **Actions \> Build and publish website \> Run workflow**.
 
 The site will be at <https://zamanishahriar.github.io>. From then on, step 4 above updates it.
 
