@@ -1,5 +1,5 @@
 # The single source for every publication list on the site (Publications page,
-# home page, research pages and generated CV). To add a paper, copy a block to the top.
+# home page and research pages). To add a paper, copy a block to the top.
 #
 #   selected: true   also shows it on the home page
 #   note:            optional, e.g. joint first authorship

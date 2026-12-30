@@ -34,7 +34,7 @@ The site will be at <https://zamanishahriar.github.io>. From then on, step 4 abo
 | A paper's summary page | its file in `publications/` |
 | Talks and posters | `_includes/_talks.md` |
 | Learn pages | the files in `learn/`; the list of them is `_includes/_learn-list.md` |
-| CV | `cv/shahriar-zamani-cv.qmd` (see [Use your own CV](#use-your-own-cv)) |
+| CV | `cv/shahriar-zamani-cv.pdf` (see [Update your CV](#update-your-cv)) |
 | Numbers in the charts | `data/charts.yml` |
 | The five icons under the photo | `_includes/_profile-links.md` |
 | Photo | `images/shahriar-zamani.jpg` |
@@ -85,15 +85,12 @@ In `data/publications.yml`, under `publications:`. Keep the indentation:
 
 To give the paper a summary page, copy a file in `publications/` and rename it, for example to `my-paper.qmd`. Give it exactly the same title as in the block above, then add `page: my-paper` to the block.
 
-### Use your own CV
-
-The CV is generated from `cv/shahriar-zamani-cv.qmd`. To use a finished PDF instead:
+### Update your CV
 
 1.  Remove your home address, phone number and other people's details. Everything in the PDF becomes public.
-2.  Delete `cv/shahriar-zamani-cv.qmd`.
-3.  Save your PDF as `cv/shahriar-zamani-cv.pdf`.
+2.  Save the new PDF as `cv/shahriar-zamani-cv.pdf`, replacing the old one. Keep the name the same, so links to it still work.
 
-Keep the full version in `private/`, which Git ignores.
+New papers and talks on the website do not appear in the CV by themselves. Keep any longer version in `private/`, which Git ignores.
 
 ## If something looks wrong
 
