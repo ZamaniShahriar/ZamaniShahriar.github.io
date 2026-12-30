@@ -7,7 +7,7 @@ subtitle: "I use large cohorts and tumor genomes to ask who develops cancer, by 
 
 ## My work involves
 
-::: {.two-columns}
+::: two-columns
 **Large cohorts.** Studies that follow people for decades, pooled consortium data and national health records.
 
 **Germline genomics.** Rare and common inherited variants, and whether carriers develop cancer more often.

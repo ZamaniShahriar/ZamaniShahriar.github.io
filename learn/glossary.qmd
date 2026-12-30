@@ -27,8 +27,8 @@ subtitle: "Plain definitions of the terms used across this site."
 
 **Odds ratio.** A comparison of the odds of an outcome in two groups. A value of 1 means no difference. [Read the explanation](/learn/odds-ratios.qmd).
 
-**Precancer.** Abnormal tissue that may turn into cancer but often does not.
+**Precancer.** Abnormal tissue that may turn into cancer; however, it often does not.
 
 **Somatic variant.** A change in DNA that arises during life, in one cell and its descendants.
 
-**Subsequent neoplasm.** A new tumor in someone who has already had cancer. It is separate from the first cancer and is not a relapse.
+**Subsequent neoplasm.** A new tumor in someone who has already had cancer. It is different from the first cancer and is not a relapse.

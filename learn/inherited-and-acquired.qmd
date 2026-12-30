@@ -18,8 +18,8 @@ Up to 10% of cancers may be caused by inherited genetic changes ([National Cance
 
 ## Why both matter
 
-An inherited variant can weaken a safeguard, such as a DNA repair pathway. Acquired changes then build up more easily. In survivors of childhood cancer, a third influence comes into play, because radiation and some chemotherapy also damage DNA.
+An inherited (germline) variant can weaken a safeguard, like a DNA repair pathway. Acquired (somatic) changes then build up more easily. In survivors of childhood cancer, a third influence comes into play, because radiation and some chemotherapy also damage DNA.
 
-In our study of survivors, odds ratios ranged from 2.6 to 20.4 when the gene matched the cancer. Across all dominant susceptibility genes and all later tumors, the odds ratio was 1.4. A variant tells you most about the cancers its gene is known for.
+In our study of childhood cancer survivors, odds ratios ranged from 2.6 to 20.4 when the gene with a damaging germline variant matched their subsequent cancer - for example, a variant carrier of *BRCA1* who survived childhood sarcoma and later developed breast cancer. Across all autosomal dominant susceptibility genes and all later tumors, the odds ratio was 1.4. A variant tells you most about the risk of a cancer when its gene is implicated for it.
 
 [See the chart and the research behind it](/research/germline-genetics.qmd).

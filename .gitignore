@@ -5,3 +5,5 @@
 # Never publish the full CV: it has a home address and phone number
 /private/
 CV_*.pdf
+
+/.luarc.json

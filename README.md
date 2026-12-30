@@ -4,10 +4,10 @@ My academic website, built with [Quarto](https://quarto.org). Pages are plain te
 
 ## Edit, check, publish
 
-1. **Open:** in Positron, choose **File > Open Folder** and pick this folder.
-2. **Preview:** press **Cmd+Shift+B**. The site opens in your browser and refreshes when you save. Run only one preview at a time.
-3. **Check:** stop the preview (**Ctrl+C** in its terminal), then choose **Terminal > Run Task > Check website**. A line starting with `OK` means every page, paper, chart and link is in place.
-4. **Publish:** open the Source Control panel, type a short message, and click **Commit**, then **Sync Changes**. GitHub rebuilds the site in a minute or two.
+1.  **Open:** in Positron, choose **File \> Open Folder** and pick this folder.
+2.  **Preview:** press **Cmd+Shift+B**. The site opens in your browser and refreshes when you save. Run only one preview at a time.
+3.  **Check:** stop the preview (**Ctrl+C** in its terminal), then choose **Terminal \> Run Task \> Check website**. A line starting with `OK` means every page, paper, chart and link is in place.
+4.  **Publish:** open the Source Control panel, type a short message, and click **Commit**, then **Sync Changes**. GitHub rebuilds the site in a minute or two.
 
 While the repository is private, step 4 saves your work to GitHub and tests that it builds, but nothing goes online.
 
@@ -15,16 +15,16 @@ While the repository is private, step 4 saves your work to GitHub and tests that
 
 Do this once, on the repository's page on github.com. It makes everything here public, including past versions of every file.
 
-1. **Settings > General > Danger Zone > Change visibility**, and choose public.
-2. **Settings > Pages**, and set **Source** to **GitHub Actions**.
-3. **Actions > Build and publish website > Run workflow**.
+1.  **Settings \> General \> Danger Zone \> Change visibility**, and choose public.
+2.  **Settings \> Pages**, and set **Source** to **GitHub Actions**.
+3.  **Actions \> Build and publish website \> Run workflow**.
 
 The site will be at <https://zamanishahriar.github.io>. From then on, step 4 above updates it.
 
 ## What to edit
 
 | To change | Edit |
-|---|---|
+|------------------------------------|------------------------------------|
 | Home page, bio, news | `index.qmd` |
 | Papers, wherever they are listed | `data/publications.yml` |
 | Research area names and cards | the end of `data/publications.yml` |
@@ -49,7 +49,7 @@ News, talks and papers appear in the order they are written, so add new ones at 
 
 In `index.qmd`, under `## News`:
 
-```markdown
+``` markdown
 [June 2027]{.when} New paper in *Journal Name* on the topic. [Read it](https://doi.org/10.1000/example).
 ```
 
@@ -57,7 +57,7 @@ In `index.qmd`, under `## News`:
 
 In `_includes/_talks.md`. Keep the backslash at the end of the first line:
 
-```markdown
+``` markdown
 **Title of the talk** [Jun 2027]{.when}\
 Talk, Name of the Meeting, City, State
 ```
@@ -66,7 +66,7 @@ Talk, Name of the Meeting, City, State
 
 In `data/publications.yml`, under `publications:`. Keep the indentation:
 
-```yaml
+``` yaml
   - title: "Title of the paper"
     authors: "Zamani SA, Second AB, Last CD"
     journal: "Journal Name"
@@ -86,9 +86,9 @@ To give the paper a summary page, copy a file in `publications/` and rename it, 
 
 The CV is generated from `cv/shahriar-zamani-cv.qmd`. To use a finished PDF instead:
 
-1. Remove your home address, phone number and other people's details. Everything in the PDF becomes public.
-2. Delete `cv/shahriar-zamani-cv.qmd`.
-3. Save your PDF as `cv/shahriar-zamani-cv.pdf`.
+1.  Remove your home address, phone number and other people's details. Everything in the PDF becomes public.
+2.  Delete `cv/shahriar-zamani-cv.qmd`.
+3.  Save your PDF as `cv/shahriar-zamani-cv.pdf`.
 
 Keep the full version in `private/`, which Git ignores.
 
@@ -102,7 +102,7 @@ Keep the full version in `private/`, which Git ignores.
 ## Special pieces
 
 | Write this in a page | To get |
-|---|---|
+|----|----|
 | `{{< chart liver >}}` | a chart from `data/charts.yml` |
 | `{{< pubs area=evolution >}}` | the papers in one research area |
 | `::: {.numbers}` | large key numbers (see `research/evolution.qmd`) |
@@ -110,4 +110,4 @@ Keep the full version in `private/`, which Git ignores.
 
 ## Credits
 
-Typeface: Schibsted Grotesk (SIL Open Font License, `fonts/OFL.txt`). Icons: Simple Icons (CC0) and Bootstrap Icons (MIT).
+Typeface: Schibsted Grotesk (SIL Open Font License, `fonts/OFL.txt`). Icons: Simple Icons (CC0) and Bootstrap Icons (MIT). The browser tab icon is an original drawing after Photo 51, the X-ray image of DNA by Rosalind Franklin and Raymond Gosling (King's College London, 1952).

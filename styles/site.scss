@@ -62,6 +62,7 @@ body.home #title-block-header .subtitle { font-size: 1rem; margin-bottom: 0; }
 .area { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; position: relative; padding: 1.35rem 1.5rem; border-radius: 8px; background: $panel; }
 .area h3 { margin: 0 0 .35rem; font-size: 1.2rem; }
 .area h3 a { text-decoration: none; }
+body.home .area h3 a { font-weight: 700; } // bold on the home page only
 .area h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; } // makes the whole card clickable
 .area:hover h3 a { text-decoration: underline; }
 .area p { margin: 0; color: $muted; }

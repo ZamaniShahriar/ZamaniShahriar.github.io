@@ -3,7 +3,7 @@ title: "From Barrett's esophagus to cancer"
 subtitle: "What Barrett's is, why most people who have it never get cancer, and why it still matters."
 ---
 
-The esophagus is lined with flat cells, a little like skin. In some people that lining is replaced by tissue that looks more like the intestine. This is Barrett's esophagus.
+The esophagus is lined with flat cells (squamous epithelium), a little like skin. In some people that lining is replaced by tissue that looks more like the intestine (columnar epithelium). This is Barrett's esophagus.
 
 ::: {.pathway}
 1. **Healthy lining**\
@@ -28,7 +28,7 @@ It is a warning that can be seen before cancer exists. Doctors can check people 
 
 ## Why do some patients seem to have no Barrett's?
 
-At diagnosis, only about half of people with esophageal adenocarcinoma have visible Barrett's. In our study of 3,100 patients, those with and without it had matching risk factors and tumor genomes. Barrett's was missing more often when the cancer was advanced. The likeliest explanation is that the tumor had grown over it.
+At diagnosis, only about half of people with esophageal adenocarcinoma have visible Barrett's. In our study of 3,100 patients, those with and without it had matching risk factors and tumor genomes. Barrett's was missing more often when the cancer was advanced. The likeliest explanation is that the tumor had grown over it. This was supported by our spatial transcriptomics data showing Barrett's signatures in the tumor tissue of patients without any micro- or macroscopic evidence of Barrett's.
 
 ## Go deeper
 

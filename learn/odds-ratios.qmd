@@ -20,8 +20,6 @@ A large odds ratio can still mean a small risk if the outcome is rare. Move the 
 
 {{< include /_includes/_risk-tool.md >}}
 
-## An association is not a cause
+## An association is not necessarily a cause
 
 People who take a medicine differ from people who do not. They may be older or sicker, and researchers can adjust only for what they can measure. That is why the higher risk with bile acid sequestrants above does not show that they cause liver cancer.
-
-[See more examples from my research](/research/other.qmd).
