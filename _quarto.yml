@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: _site
+  post-render: tools/link-previews.ts
   render:
     - "*.qmd"
     - "research/*.qmd"
@@ -25,6 +26,8 @@ website:
   image: images/shahriar-zamani.jpg
   favicon: images/favicon.svg
   open-graph: true
+  twitter-card:
+    card-style: summary
   search: false
   navbar:
     right:
@@ -49,6 +52,7 @@ format:
       dark: [cosmo, styles/dark.scss, styles/site.scss, styles/charts.scss]
       light: [cosmo, styles/light.scss, styles/site.scss, styles/charts.scss]
     toc: false
+    canonical-url: true
     anchor-sections: false
     link-external-newwindow: false
     # Load the typeface early, so text does not jump. Then the icon as an image, for older browsers and phones

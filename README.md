@@ -42,7 +42,7 @@ The site will be at <https://zamanishahriar.github.io>. From then on, step 4 abo
 | Site name, menu, footer | `_quarto.yml` |
 | Colors | `styles/dark.scss`, `styles/light.scss` |
 | Layout and type | `styles/site.scss`, `styles/charts.scss` |
-| A page's description in search results | its `subtitle`, or add `description-meta: "..."` at the top of the page |
+| A page's description in search results and shared links | its `subtitle`, or add `description-meta: "..."` at the top of the page |
 
 ## Common jobs
 

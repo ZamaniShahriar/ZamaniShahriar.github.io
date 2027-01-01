@@ -17,7 +17,7 @@ Two signatures, SBS17a and SBS17b, dominate esophageal adenocarcinoma. SBS17a is
 - **Faults in repair.** Others appear when a DNA repair pathway stops working.
 - **Timing.** Comparing precancer with advanced tumors shows which processes were active early.
 
-Many signatures still have no known cause ([Alexandrov and colleagues, *Nature* 2020](https://doi.org/10.1038/s41586-020-1943-3)). SBS17 (A or B) is one of them.
+Many signatures still have no known cause ([Alexandrov and colleagues, *Nature* 2020](https://doi.org/10.1038/s41586-020-1943-3)). SBS17a and SBS17b are two of them.
 
 ## Go deeper
 
